@@ -1,0 +1,133 @@
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body */
+body {
+    background: linear-gradient(145deg, #ffc6f0, #c094b4);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Título principal  */
+h1{
+    margin-bottom: 20px;
+    color: #444;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* contenedor principal */
+.contenedor {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* formulario */
+.form {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    width: 100%;
+    align-items: center;
+    
+}
+
+/* inputs */
+input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #c094b4;
+}
+/* input type color  */
+input[type="color"]::-webkit-color-swatch {
+    border-radius: 8px;
+    border: none;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+/* botón */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #c094b4;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #a9789c;
+    transform: scale(1.05);
+}
+
+.resultado {
+    margin-top: 15px;
+    font-size: 1.2em;
+    color: #333;
+    min-height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Lista de operaciones */
+ul{
+    list-style: none;
+}
+
+ul li{
+    padding: 5px 0;
+}
+
+/* media queries */
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .contenedor {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .form {
+        grid-template-columns: 1fr;
+    }
+
+    label {
+        text-align: left;
+    }
+
+    input {
+        width: 100%;
+    }
+}

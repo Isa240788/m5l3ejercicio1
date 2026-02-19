@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio DOM</title>
+
+    <!-- Hoja de estilo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Título Principal -->
+    <h1>Ejercicios DOM</h1>
+
+    <!-- Sección: Repetir la palabra -->
+    <section class="contenedor">
+        <!-- título  -->
+        <h2>🗣️ Repeticiones de Palabra</h2>
+        <!-- Instrucción  -->
+        <p>Ingresa una palabra y el número de repeticiones:</p>
+        
+        <!-- Formulario -->
+        <div class="form">
+            <!-- Palabra  -->
+            <label for="palabra">Palabra:</label>
+            <input type="text" name="palabra" id="palabra" placeholder="Escribe una palabra">
+            <!-- Número de repeticiones  -->
+            <label for="numeroRepeticiones">Número de repeticiones:</label>
+            <input type="number" name="number" id="numeroRepeticiones" placeholder="Número de repeticiones" min="1">
+        </div>
+        <!-- boton de acción -->
+        <button id="btnRepetir">¡Repetir!</button>
+        <!-- resultado -->
+        <div class="resultado" id="resultadoRepetir"></div>    
+    </section>
+
+    <!-- Sección: Cambiar color de texto -->
+    <section class="contenedor">
+
+        <!-- título  -->
+        <h2>Elije un Color 🎨</h2>
+
+        <!-- Instrucciones -->
+        <p>Puedes escoger el color para resaltar el texto:</p>
+
+        <!-- Formulario -->
+        <div class="form">
+            <label for="color">Elija un color:</label>
+            <input type="color" name="colorResaltar" id="color">
+        </div>
+
+        <!-- boton de acción -->
+        <button id="btnResaltar">¡Aplicar!</button>
+
+        <!-- resultado -->
+        <div class="resultado" id="resultadoColor"></div>    
+    </section>
+
+    <!-- Sección: Operaciones básicas con dos números -->
+    <section class="contenedor">
+        <!-- título  -->
+        <h2>🧮 Operatoria Básica</h2>
+        <!-- Instrucción  -->
+        <p>Ingresa dos número y podrás tener el resultado por pantalla de las 4 operaciones matemáticas básicas 🔢 <strong>(suma, resta, multiplicación y división)</strong>:</p>
+        
+        <!-- Formulario -->
+        <div class="form">
+            <!-- Número ref 1  -->
+            <label for="num1">Número 1:</label>
+            <input type="number" name="num1" id="num1" placeholder="Primer número">
+          
+            <!-- Número ref 2  -->
+            <label for="num2">Número 2: </label>
+            <input type="number" name="num2" id="num2" placeholder="Segundo número">
+
+        </div>
+        <!-- boton de acción -->
+        <button id="btnCalcular">¡Calcular!</button>
+        <!-- resultado -->
+        <div class="resultado" id="resultadoCalcular"></div>    
+    </section>
+
+    <!-- Sección: Palabra Invertida -->
+    <section class="contenedor">
+        <!-- título  -->
+        <h2>🌀 Palabra Invertida</h2>
+        <!-- Instrucción  -->
+        <p>Ingresa una palabra y se mostrará invertida:</p>
+        
+        <!-- Formulario -->
+        <div class="form">
+            <!-- palabra de referencia  -->
+            <label for="palabraInvertida">Palabra:</label>
+            <input type="text" name="palabraInvertida" id="palabraInvertida" placeholder="Palabra a invertir">
+        </div>
+        <!-- boton de acción -->
+        <button id="btnInvertir">¡Invertir!</button>
+        <!-- resultado -->
+        <div class="resultado" id="resultadoInvertir"></div>    
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
